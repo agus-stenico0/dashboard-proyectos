@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Admin</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alan+Sans:wght@300..900&family=Cinzel:wght@400..900&family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Iosevka+Charon:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Oswald:wght@200..700&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <aside>
+        <h2>Appwise Admin</h2> 
+        <nav>
+            <ul>
+                <li><a href="#" id="btn-dashboard">Dashboard🚀</a></li>
+                <li>
+                    <details>
+                        <summary id="btn-proyectos">Proyectos📁</summary>
+                        <a href="#" data-src="https://agus-stenico0.github.io/receta-pagina/">La receta de la abuela</a> <br>
+                        <a href="#" data-src="https://agus-stenico0.github.io/blog-pagina/">El blog del hacker</a> <br>
+                        <a href="#" data-src="https://agus-stenico0.github.io/formulario-registro/">Registro de usuario</a> <br>
+                        <a href="#" data-src="https://agus-stenico0.github.io/landing-pagina/">Landing page producto</a> <br>
+                        <a href="#" data-src="https://agus-stenico0.github.io/gestor-de-tareas/">Gestor de tareas</a> <br>
+                        <a href="#" data-src="https://agus-stenico0.github.io/Acordeon-pagina/">FAQ Acordeon</a> <br>
+                        <a href="#" data-src="https://agus-stenico0.github.io/directorio-empleados/">Directorio de empleados</a> <br>
+                        <a href="#" data-src="https://agus-stenico0.github.io/carrito-de-compras/">Carrito de compras</a> <br>
+                        <a href="#" data-src="https://agus-stenico0.github.io/buscador-mapas/">Buscar en el mapa</a>
+                    </details>
+                </li>
+                <li>
+                    <details>
+                        <summary id="btn-juegos">Juegos🎮</summary>
+                        <a href="#" data-src="https://agus-stenico0.github.io/videojuego-el-oraculo/">El oráculo</a> <br>
+                        <a href="#" data-src="https://agus-stenico0.github.io/videojuego-priedra-papel-tijera/">Piedra, papel o tijera</a> <br>
+                        <a href="#" data-src="https://agus-stenico0.github.io/videojuego-memotest/">Memotest</a> <br>
+                        <a href="#" data-src="https://agus-stenico0.github.io/videojuego-wack-a-mole/">Wack a Mole</a> <br>
+                        <a href="#" data-src="https://agus-stenico0.github.io/videojuego-clicker/">Clicker</a> <br>
+                        <a href="#" data-src="https://agus-stenico0.github.io/videojuego-ping-pong/">Ping Pong</a> <br>
+                    </details>
+                </li>                
+            </ul>
+        </nav>
+        
+    </aside>
+    <main>
+        <header>
+            <input type="search" id="input-busqueda" placeholder="Buscar">
+            
+            <div id="perfil">
+                <p>Admin</p>
+                <img src="./assets/avatar.png" alt="Foto usuario">
+            </div>
+        </header>
+
+        <section id="dashboard">
+            <h1>¡Bienvenido a mi Dashboard de Proyectos!</h1>
+            <h2>Soy Agustin Stenico y me encanta el desarrollo web</h2>
+            <div class="container-introduccion">
+                <p>
+                    Aquí encontraras los proyectos y juegos realizados en el curso de Desarrollo FullStack de Appwise Academy
+                </p>
+                <!-- <p id="text-tecnologias">Tecnologias</p> -->
+                <ul id="lista-lenguajes">
+                    <li id="html">HTML</li>
+                    <li id="css">CSS</li>
+                    <li id="javascript">JavaScript</li> 
+                </ul>
+                <div class="cards">
+                    <div class="card">📁 9 Proyectos</div>
+                    <div class="card">🎮 6 Juegos</div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="lista-proyectos" class="proyectos">
+            <div class="wrapper-iframe">
+                <iframe src="" frameborder="0" loading="lazy" allowfullscreen></iframe>
+            </div>
+        </section>
+
+        <section id="lista-juegos" class="proyectos">
+            <div class="wrapper-iframe">
+                <iframe src="" frameborder="0" loading="lazy" allowfullscreen></iframe>
+            </div>
+        </section>
+    </main>
+    
+    <script type="module" src="./js/app.js"></script>
+</body>
+</html>
